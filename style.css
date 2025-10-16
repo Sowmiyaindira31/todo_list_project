@@ -1,0 +1,142 @@
+:root {
+  --bg: linear-gradient(135deg, #d367d2, #8e4dcf);
+  --card-bg: rgba(100, 93, 98, 0.15);
+  --text-color: #ffffff;
+  --button-bg: #4a1054;
+  --button-hover: #3dc64b;
+}
+
+body.dark {
+  --bg: linear-gradient(135deg, #0d1320, #142137);
+  --card-bg: rgba(236, 224, 224, 0.3);
+  --text-color: #000000;
+  --button-bg: #0d345f;
+  --button-hover: #3182ce;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: var(--bg);
+  color: var(--text-color);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  transition: 0.4s ease;
+}
+
+.todo-container {
+  background: var(--card-bg);
+  backdrop-filter: blur(10px);
+  padding: 30px;
+  border-radius: 20px;
+  width: 400px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.input-area {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+}
+
+button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 10px;
+  background-color: var(--button-bg);
+  color: rgb(252, 252, 252);
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: var(--button-hover);
+  transform: scale(1.05);
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+li {
+  background: rgba(253, 248, 248, 0.1);
+  padding: 10px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: 0.5s;
+}
+
+li.completed span {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+}
+
+.actions button {
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+  font-size: 18px;
+  transition: 0.2s;
+}
+
+.actions button:hover {
+  transform: scale(1.2);
+}
+
+.filters,
+.theme-toggle {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+}
+
+.filters select {
+  padding: 8px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+}
+
+.theme-toggle button {
+  font-size: 14px;
+  background: var(--button-bg);
+  color: white;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.theme-toggle button:hover {
+  background: var(--button-hover);
+}
